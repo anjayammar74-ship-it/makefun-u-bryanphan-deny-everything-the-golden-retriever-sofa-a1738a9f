@@ -1,0 +1,6 @@
+Output: /output/entry.png
+Format: PNG, 1024x1024 pixels, RGB, well under the 1 MiB gate.
+Content: one editorial cartoon of a golden retriever sitting proudly in the
+middle of an exploded sofa cushion, white fluff everywhere, one paw raised
+in denial, wearing the calm of a dog who is certain nothing happened.
+Produced by: python3 main.py (standard library only, deterministic).
